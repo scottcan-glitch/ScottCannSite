@@ -23,7 +23,7 @@ The **Experience** section uses 3 lane labels: Industry (2 entries), Research (1
 - `tests/smoke.spec.ts` — 14 Playwright smoke tests
 - `ROADMAP.md` — categorized backlog with semester milestones
 - `assets/headshot.jpg` — headshot photo (placeholder, to be provided)
-- `assets/scott-cann-resume.pdf` — resume PDF (placeholder, to be provided)
+- `assets/projects/12_1_2026 Scott Cann Resume.pdf` — resume PDF linked from hero and modal
 - `ref/` — reference resumes (not deployed)
 
 ### CI checks (branch protection)

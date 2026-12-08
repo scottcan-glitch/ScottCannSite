@@ -59,7 +59,7 @@ Personal portfolio site for Scott Cann — [scottcan-glitch.github.io/ScottCannS
 
 ### Contact & Resume
 - **Contact Me** → `mailto:scottcan@umich.edu?subject=Hello%20Scott`
-- **Resume** → opens `assets/scott-cann-resume.pdf` in a new tab
+- **Resume** → opens `assets/projects/12_1_2026 Scott Cann Resume.pdf` in a new tab
 
 ## Tech Stack
 
